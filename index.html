@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>X</title>
+        <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7-2sOfz084Sf_8GNAaOrpmIqLB6XWSddGne-oh7q1Nw&s=10">
+        <style>
+            @keyframes rainbow {
+                0% {
+                    color: #ff0000;
+                }
+                14% {
+                    color: #ffae00;
+                }
+                28% {
+                    color: #eeff00;
+                }
+                42% {
+                    color: #00ff00;
+                }
+                56% {
+                    color: #00ffff;
+                }
+                70% {
+                    color: #0400ff;
+                }
+                84% {
+                    color: #fb00ff;
+                }
+                100% {
+                    color: #ff0000;
+                }
+            }
+            .rainbowtext {
+                transition: 0.2s;
+                color: #000000;
+            }
+            .rainbowtext:hover {
+                animation: rainbow 5s infinite;
+                transform: scale(1.5);
+            }
+            .click {
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="rainbowtext"><span class="click">本物のxに飛ぶ</span></h1>
+    </body>
+</html>
